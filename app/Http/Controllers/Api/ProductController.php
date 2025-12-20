@@ -11,7 +11,7 @@ class ProductController extends Controller
     public function index(request $request){
 $perPage = (int) ($request->query('per_page') ?? $request->query('perPage', 10));
         $perPage= max(1, min($perPage, 100));
-        $products= Product::query()->paginate($perPage)->withQueryString();
+        $products= Product::query()->where('quantity', '>', 0)->paginate($perPage)->withQueryString();
         $products->setCollection(
            $products->getCollection()->map(fn($p) => $this->mapProduct($p))
         );
