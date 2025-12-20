@@ -60,14 +60,7 @@ Follow these steps to set up the project locally:
     php artisan storage:link
     ```
 
-7.  **Create Admin User**
-    Create a user to access the Filament Admin Panel:
-    ```bash
-    php artisan make:filament-user
-    ```
-    Follow the prompts to enter a name, email, and password.
-
-8.  **Run the Server**
+7.  **Run the Server**
     Start the local development server:
     ```bash
     php artisan serve
@@ -77,7 +70,7 @@ Follow these steps to set up the project locally:
 Admin URL:
 http://127.0.0.1:8000/admin
 
-Login Credentials:
+Login Credentials (created by seeder):
 Email: admin@email.com  
 Password: password123   
 
